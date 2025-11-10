@@ -1,0 +1,32 @@
+EMNIST CLASSIFICATION RESULTS
+==================================================
+
+DATASET INFO:
+--------------------
+- Dataset: EMNIST Letters
+- Samples per class: 50
+- Total Classes: 26
+
+MODEL PARAMETERS:
+--------------------
+HOG Parameters:
+  - winSize: (28,28)
+  - blockSize: (14,14)
+  - blockStride: (7,7)
+  - cellSize: (7,7)
+  - nbins: 9
+
+SVM Parameters:
+  - kernel: rbf
+  - C: 1.0
+  - gamma: scale
+
+EVALUATION METHOD:
+--------------------
+- Leave-One-Out Cross Validation (LOOCV)
+
+RESULTS:
+--------------------
+Accuracy:  0.8377
+Precision: 0.8418
+F1-Score:  0.8386
